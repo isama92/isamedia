@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.20](https://github.com/isama92/isamedia/compare/v0.1.19...v0.1.20) - 2026-12-13
+
+### Other
+
+- bump Swatinem/rust-cache from f0d9c3887740aee45f6153b24b3a6b815192ec16 to eedcf2fb1c22f010a0eb66b92f378c110977f266 ([#82](https://github.com/isama92/isamedia/pull/82))
+- bump amannn/action-semantic-pull-request from 6.1.1 to 6.1.4 ([#84](https://github.com/isama92/isamedia/pull/84))
+- bump release-plz/action from 0.5.139 to 0.5.149 ([#85](https://github.com/isama92/isamedia/pull/85))
+
 ## [0.1.19](https://github.com/isama92/isamedia/compare/v0.1.18...v0.1.19) - 2026-10-07
 
 ### Other
